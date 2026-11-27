@@ -11,6 +11,8 @@ data/cord/
 runs/
 SUBMIT.md
 .claude/
+# Copy of the hackathon showcase entry; it lives in the finetune-anywhere fork.
+showcase-entry/
 *.xlsx
 *.csv
 !data/labels.example.csv
