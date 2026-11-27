@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.gradio/
+
+# Real receipts carry names, phone numbers and medical details. Keep them out of git.
+data/receipts/
+data/private/
+# Public benchmark: re-download with the commands in the README instead of committing 234 MB.
+data/cord/
+runs/
+SUBMIT.md
+.claude/
+*.xlsx
+*.csv
+!data/labels.example.csv
